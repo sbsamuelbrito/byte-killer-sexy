@@ -1,0 +1,25 @@
+# Logs de instalacao (gerados em runtime)
+logs/
+
+# Arquivos temporarios e de demo
+_demo_ui.ps1
+_*.ps1
+_*.txt
+
+# Arquivos de arte temporarios
+ascii-art*.txt
+video_ascii.webm
+
+# Imagens de referencia
+*.jpg
+*.png
+*.webm
+
+# Frames extraidos
+_frames/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~

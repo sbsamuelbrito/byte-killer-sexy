@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "key": "winget",
+      "name": "winget (App Installer)",
+      "category": "Base",
+      "method": "winget",
+      "ids": ["Microsoft.AppInstaller"],
+      "aliases": ["winget", "app installer"],
+      "verify": { "type": "command", "command": "winget", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Gerenciador de pacotes da Microsoft. Tambem e verificado automaticamente no inicio."
+    },
+    {
+      "key": "wsl",
+      "name": "WSL 2 + Ubuntu",
+      "category": "Sistema",
+      "method": "wsl",
+      "ids": ["Microsoft.WSL"],
+      "aliases": ["wsl", "linux", "ubuntu"],
+      "verify": { "type": "command", "command": "wsl", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Habilita os recursos do Windows, instala o WSL 2 e a distro Ubuntu sem abrir o assistente."
+    },
+    {
+      "key": "git",
+      "name": "Git",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["Git.Git"],
+      "aliases": ["git"],
+      "verify": { "type": "command", "command": "git", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Git para Windows, incluindo Git Bash."
+    },
+    {
+      "key": "nodejs",
+      "name": "Node.js LTS",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["OpenJS.NodeJS.LTS", "OpenJS.NodeJS"],
+      "aliases": ["node", "nodejs", "node.js", "npm"],
+      "verify": { "type": "command", "command": "node", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Node.js LTS com npm. Necessario para OpenCode CLI e Claude Code via npm."
+    },
+    {
+      "key": "python",
+      "name": "Python 3",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["Python.Python.3.14", "Python.Python.3.13", "Python.Python.3.12"],
+      "aliases": ["python", "python3", "py"],
+      "verify": { "type": "command", "command": "py", "args": ["-3", "--version"] },
+      "installByDefault": true,
+      "notes": "Python 3.14 com fallback para 3.13/3.12. Inclui o launcher py."
+    },
+    {
+      "key": "vscode",
+      "name": "Visual Studio Code",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["Microsoft.VisualStudioCode"],
+      "aliases": ["vscode", "vs code", "code"],
+      "verify": { "type": "command", "command": "code", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Editor com o comando code disponivel no PATH."
+    },
+    {
+      "key": "github-desktop",
+      "name": "GitHub Desktop",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["GitHub.GitHubDesktop"],
+      "aliases": ["github", "github desktop"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "Cliente desktop do GitHub. Requer login na primeira execucao."
+    },
+    {
+      "key": "github-cli",
+      "name": "GitHub CLI (gh)",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["GitHub.cli"],
+      "aliases": ["gh", "github cli"],
+      "verify": { "type": "command", "command": "gh", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "CLI oficial do GitHub. Autentique com gh auth login."
+    },
+    {
+      "key": "termius",
+      "name": "Termius",
+      "category": "Ferramentas",
+      "method": "winget",
+      "ids": ["Termius.Termius"],
+      "aliases": ["termius", "ssh"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "Cliente SSH e SFTP."
+    },
+    {
+      "key": "winrar",
+      "name": "WinRAR",
+      "category": "Ferramentas",
+      "method": "winget",
+      "ids": ["RARLab.WinRAR"],
+      "aliases": ["winrar", "rar"],
+      "verify": { "type": "path", "path": "%ProgramFiles%\\WinRAR\\WinRAR.exe" },
+      "installByDefault": true,
+      "notes": "Compactador de arquivos."
+    },
+    {
+      "key": "docker",
+      "name": "Docker Desktop",
+      "category": "Desenvolvimento",
+      "method": "winget",
+      "ids": ["Docker.DockerDesktop"],
+      "aliases": ["docker", "docker desktop"],
+      "verify": { "type": "command", "command": "docker", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Requer WSL 2 e virtualizacao habilitada na BIOS. Adiciona o usuario ao grupo docker-users."
+    },
+    {
+      "key": "llama-cpp",
+      "name": "llama.cpp (CLI)",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["ggml.llamacpp"],
+      "aliases": ["llama", "llama.cpp", "llamacpp"],
+      "verify": { "type": "command", "command": "llama-cli", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Interpretador local de modelos GGUF (llama-cli e llama-server). Ollama e LM Studio estao nas opcoes extras."
+    },
+    {
+      "key": "antigravity",
+      "name": "Google Antigravity IDE",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["Google.AntigravityIDE"],
+      "aliases": ["antigravity", "antigravity ide"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "IDE agentica do Google. O Antigravity Agent Manager e uma entrada opcional."
+    },
+    {
+      "key": "t3code",
+      "name": "T3 Code",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["T3Tools.T3Code"],
+      "aliases": ["t3", "t3code", "t3 code"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "Orquestrador de agentes de codigo."
+    },
+    {
+      "key": "opencode-desktop",
+      "name": "OpenCode Desktop",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["Anomaly.OpenCode.Desktop", "SST.OpenCodeDesktop"],
+      "aliases": ["opencode desktop", "opencode app"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "Aplicativo desktop do OpenCode."
+    },
+    {
+      "key": "opencode-cli",
+      "name": "OpenCode Terminal (CLI)",
+      "category": "IA",
+      "method": "opencode-cli",
+      "ids": ["Anomaly.OpenCode", "SST.opencode"],
+      "package": "@opencode/cli",
+      "altPackages": ["opencode-ai"],
+      "aliases": ["opencode", "opencode terminal", "opencode cli"],
+      "verify": { "type": "command", "command": "opencode", "args": ["--version"] },
+      "installByDefault": true,
+      "requires": ["nodejs"],
+      "notes": "Tenta npm (@opencode/cli), depois winget e por fim o binario standalone."
+    },
+    {
+      "key": "claude-desktop",
+      "name": "Claude Desktop",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["Anthropic.Claude"],
+      "aliases": ["claude", "claude app", "claude desktop"],
+      "verify": { "type": "winget" },
+      "installByDefault": true,
+      "notes": "Aplicativo desktop do Claude."
+    },
+    {
+      "key": "claude-code",
+      "name": "Claude Code Terminal (CLI)",
+      "category": "IA",
+      "method": "claude-code",
+      "ids": ["Anthropic.ClaudeCode"],
+      "altPackages": ["@anthropic-ai/claude-code"],
+      "aliases": ["claude code", "claude-code", "claudecode", "claude terminal"],
+      "verify": { "type": "command", "command": "claude", "args": ["--version"] },
+      "installByDefault": true,
+      "notes": "Tenta winget, depois o instalador nativo oficial e por fim npm."
+    },
+    {
+      "key": "antigravity-manager",
+      "name": "Google Antigravity (Agent Manager)",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["Google.Antigravity"],
+      "aliases": ["antigravity manager", "agent manager"],
+      "verify": { "type": "winget" },
+      "installByDefault": false,
+      "optional": true,
+      "notes": "Central de orquestracao de agentes do Google. Opcional."
+    },
+    {
+      "key": "ollama",
+      "name": "Ollama",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["Ollama.Ollama"],
+      "aliases": ["ollama"],
+      "verify": { "type": "command", "command": "ollama", "args": ["--version"] },
+      "installByDefault": false,
+      "optional": true,
+      "notes": "Alternativa ao llama.cpp para rodar modelos localmente. Opcional."
+    },
+    {
+      "key": "lmstudio",
+      "name": "LM Studio",
+      "category": "IA",
+      "method": "winget",
+      "ids": ["ElementLabs.LMStudio"],
+      "aliases": ["lm studio", "lmstudio"],
+      "verify": { "type": "winget" },
+      "installByDefault": false,
+      "optional": true,
+      "notes": "Interface grafica para modelos locais. Opcional."
+    }
+  ]
+}

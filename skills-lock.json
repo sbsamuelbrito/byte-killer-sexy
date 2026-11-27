@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "ascii-image-to-ascii": {
+      "source": "full-stack-skills/ascii-skills",
+      "commit": "360553d8c3dac3c67dd6aceed6ad118fcfd9531f",
+      "sourceType": "github",
+      "skillPath": "skills/ascii-image-to-ascii/SKILL.md",
+      "computedHash": "23eab15baaa092053bb9e85234b7b8254b0c8bc8191f43a6427dae0a73291ce1"
+    }
+  }
+}
